@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ibrahim Ben Lazrak – Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&family=Barlow+Condensed:wght@600;700&family=Bricolage+Grotesque:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/ui.css">
+<link rel="stylesheet" href="css/name.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/photo.css">
+</head>
+<body data-view="games">
+<header><div class="wrap">
+  <div class="hero">
+    <div class="hero-text">
+      <div class="mono" style="color:var(--muted)">Portfolio · Sousse, Tunisia · open to Europe</div>
+      <h1>Ibrahim<br>Ben Lazrak</h1>
+      <p class="lead">I build games and VR training simulations in Unity and Unreal Engine, and my work is used by hospitals, universities and industrial clients. I'm looking for a job or a Master's (M2) in Europe.</p>
+      <div class="links mono">
+        <a href="mailto:benlazrakibrahim@gmail.com">Email</a>
+        <a href="https://github.com/ibrahimlazrak" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/ibrahim-ben-lazrak/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <img class="hero-photo" src="assets/myphoto/imageportfolio.png" alt="Ibrahim Ben Lazrak" width="260" height="260">
+  </div>
+  <div class="tabs" role="group" aria-label="Choose a view">
+    <button data-v="games">Games</button><button data-v="xr">XR and simulation</button><button data-v="software">Software</button>
+  </div>
+  <div class="viewbar">
+    <h2 id="role" style="padding-top:0"></h2>
+    <p id="pitch"></p>
+  <div class="viz fd" id="fd"><div class="fdtop"><span>Light attack, frame data</span><span id="ph"></span></div><div class="cells" id="cells" role="img" aria-label="Frame data: 6 frames startup, 3 active, 14 recovery"></div><div class="legend"><span class="s">Startup 6f</span><span class="a">Active 3f</span><span class="r">Recovery 14f</span></div><div class="fdnote">Every attack has three phases.</div></div>
+  <canvas class="viz" id="vr" role="img" aria-label="Rotating wireframe VR headset with two controllers"></canvas>
+  </div>
+</div></header>
+
+<main class="wrap">
+<article class="p x s"><div class="mono k">Professional<br>Tadreex · Unity</div><div>
+  <a class="tl" href="project.html?id=tadreex-lobby" data-id="tadreex-lobby"></a><h3><a href="project.html?id=tadreex-lobby">Tadreex Lobby</a></h3>
+  <p>The entry point of a VR safety-training platform. One app connects to the server, checks what each client subscribed to, and downloads only their modules.</p>
+  <p class="me"><b>I built</b> the full client side: lobby and navigation, the entitlement requests, and the delivery pipeline on Unity Addressables, with remote catalogs, download progress, caching, update detection, and recovery from interrupted downloads on standalone headsets.</p>
+  <p class="stk">Unity, C#, Addressables, REST API, Meta Quest</p></div></article>
+
+<article class="p g x pro"><div class="mono k">Serious game<br>Tadreex · Unity</div><div>
+  <a class="tl" href="project.html?id=chemical-spill" data-id="chemical-spill"></a><h3><a href="project.html?id=chemical-spill">Chemical Spill Simulator</a></h3>
+  <p>VR chemical-safety training: workers practice cleaning up multiple spills and storing chemicals safely, and get scored on their mistakes.</p>
+  <p class="me"><b>I built</b> the exercise logic: hazard-compatibility rules, randomized exercises, mistake scoring and the final review.</p>
+  <p class="stk">Unity, C#, XR Interaction Toolkit, URP, Unity Localization, TextMeshPro</p></div></article>
+
+<article class="p g x pro"><div class="mono k">Serious game<br>Tadreex · Unity</div><div>
+  <a class="tl" href="project.html?id=first-aid" data-id="first-aid"></a><h3><a href="project.html?id=first-aid">First Aid Simulator</a></h3>
+  <p>VR first-aid training with seven emergency scenarios where trainees treat the victims correctly and call for help, with coaching and scoring. More scenarios are in development.</p>
+  <p class="me"><b>I built</b> the scenario flow and interactions, from the emergency call to the treatment steps and the scoring.</p>
+  <p class="stk">Unity, C#, XR Interaction Toolkit, TextMeshPro, Mixamo</p></div></article>
+
+<article class="p x"><div class="mono k">Professional<br>Tadreex · Unity</div><div>
+  <a class="tl" href="project.html?id=tour-360" data-id="tour-360"></a><h3><a href="project.html?id=tour-360">Interactive 360° Video Tours</a></h3>
+  <p>VR training built from 360° video and images captured on the client's own site. Trainees move through the site, answer questions and spot hazards. Delivered to more than 5 industrial clients.</p>
+  <p class="me"><b>I do</b> the whole chain: visiting clients to capture the footage, building the tour engine, and setting up each tour to the client's request.</p>
+  <p class="stk">Unity, C#, XR Interaction Toolkit, Shaders, ScriptableObjects, Meta Quest</p></div></article>
+
+<article class="p x"><div class="mono k">Professional<br>Tadreex · Medical</div><div>
+  <a class="tl" href="project.html?id=endoscopy-simulator" data-id="endoscopy-simulator"></a><h3><a href="project.html?id=endoscopy-simulator">Endoscopy simulator</a></h3>
+  <p>VR training that lets medical students practice endoscopy when real opportunities are scarce, built with Tunisian doctors and university hospitals.</p>
+  <p class="me"><b>I built</b> anatomical models from real medical data, endoscope movement, tissue resistance, patient reactions, and haptic feedback through controllers and gloves, with scenarios for diagnosis, emergencies, and common mistakes.</p>
+  <p class="stk">Unity, Unreal Engine, C#, C++, Blueprints, Oculus SDK</p></div></article>
+
+<article class="p x"><div class="mono k">Professional<br>Tadreex · Safety</div><div>
+  <a class="tl" href="project.html?id=risk-hunt" data-id="risk-hunt"></a><h3><a href="project.html?id=risk-hunt">Risk Hunt series and PPE selection</a></h3>
+  <p>VR exercises that train workers to spot risks and choose the right protective equipment for fire, chemical, and other hazards.</p>
+  <p class="me"><b>I built</b> the game architecture, modular systems reused across scenarios, a scoring system based on safety standards, API tracking of learner performance, and builds for Oculus and enterprise headsets.</p>
+  <p class="stk">Unity, C#, Blender, Cascadeur, Oculus SDK</p></div></article>
+
+<article class="p g x o2"><div class="mono k">Personal<br>Unreal 5.4 · AI</div><div>
+  <a class="tl" href="project.html?id=behaviorcloning" data-id="behaviorcloning"></a><h3><a href="project.html?id=behaviorcloning">Behavior Cloning</a></h3>
+  <p>A racing game where you drive and an AI slowly learns from your inputs until it plays like you.</p>
+  <p class="me"><b>I built</b> the imitation-learning setup with Unreal’s Learning Agents and PyTorch, connecting Python training to Unreal. My first AI project in the engine.</p>
+  <p class="stk">Unreal Engine 5.4, Learning Agents, PyTorch, C++, Blueprints · <a href="https://youtu.be/mM7a91IuEfI">Watch demo</a></p></div></article>
+
+<article class="p g o1"><div class="mono k">Personal<br>Unreal 5 · Action RPG</div><div>
+  <a class="tl" href="project.html?id=soulslike" data-id="soulslike"></a><h3><a href="project.html?id=soulslike">SoulsLike</a></h3>
+  <p>A Souls-like with an advanced combat system, built as my end-of-degree project.</p>
+  <p class="me"><b>I built</b> movement, health and stamina, several attack types with distinct effects, and animation for drawing weapons and taking hits, with enemy AI on behavior trees.</p>
+  <p class="stk">Unreal Engine 5, C++, Blueprints, Behavior Trees · <a href="https://youtu.be/HYxvh69Uadg">Watch demo</a></p></div></article>
+
+<article class="p g"><div class="mono k">Personal<br>Unity 2D</div><div>
+  <a class="tl" href="project.html?id=heroknight" data-id="heroknight"></a><h3><a href="project.html?id=heroknight">HeroKnight</a></h3>
+  <p>A 2D side-scroller where a knight fights with sword and shield. My first fully finished game.</p>
+  <p class="me"><b>I built</b> wall-jumping, blocking, dodging, rolling, stat bars, varied attacks with their own effects, and AI for the different enemies.</p>
+  <p class="stk">Unity 2D, C# · <a href="https://youtu.be/a1l9yv18Mzk">Watch demo</a></p></div></article>
+
+<article class="p g"><div class="mono k">Personal<br>Unity 3D</div><div>
+  <a class="tl" href="project.html?id=witchandcraft" data-id="witchandcraft"></a><h3><a href="project.html?id=witchandcraft">Witch and Craft</a></h3>
+  <p>A 3D demo with quests, NPC dialogue, and staff-projectile combat against giant spiders. I made it as a job-interview test, and it helped me get an internship.</p>
+  <p class="stk">Unity 3D, C# · <a href="https://youtu.be/iAmeZXckum8">Watch demo</a></p></div></article>
+
+<article class="p g"><div class="mono k">Client work<br>Unity 2D · Android</div><div>
+  <a class="tl" href="project.html?id=smartsport" data-id="smartsport"></a><h3><a href="project.html?id=smartsport">Smart Sport (Dominos)</a></h3>
+  <p>A digital Dominos game for PC and Android, built for a client. Play against an AI or a friend on one device.</p>
+  <p class="me"><b>I built</b> tile matching, turn flow, AI opponent, UI and UX, and Android performance tuning.</p>
+  <p class="stk">Unity 2D, C#, Android · <a href="https://youtu.be/YAtgQAVaffw">Watch demo</a></p></div></article>
+
+<article class="p g"><div class="mono k">Personal<br>Unreal 5 · 2D</div><div>
+  <a class="tl" href="project.html?id=worms" data-id="worms"></a><h3><a href="project.html?id=worms">Worms Armageddon remake</a></h3>
+  <p>A remake of the turn-based classic, my first Unreal project. Unreal dropped 2D support, so I used PaperZD to rebuild it.</p>
+  <p class="me"><b>I built</b> the physics, weapons, interactions, and levels. Only the character animations came from the internet.</p>
+  <p class="stk">Unreal Engine 5, PaperZD, Blueprints, C++ · <a href="https://youtu.be/YSdKY1CHntc">Watch demo</a></p></div></article>
+
+<article class="p s"><div class="mono k">Industry<br>Production Plus</div><div>
+  <a class="tl" href="project.html?id=production-plus" data-id="production-plus"></a><h3><a href="project.html?id=production-plus">Production Plus (ERP)</a></h3>
+  <p>A custom ERP for cardboard manufacturers covering stock, traceability from order to delivery, quotes, invoicing, and production costs.</p>
+  <p class="me"><b>I built</b> a modular architecture for client customization, a cutting-optimization engine that cut waste by 18%, reporting, stock alerts, and a React Native app for workshop managers.</p>
+  <p class="stk">.NET, WPF, C#, SQL, React, React Native</p></div></article>
+
+<article class="p s"><div class="mono k">Internship<br>KBE Elektrotechnik</div><div>
+  <a class="tl" href="project.html?id=cablepro" data-id="cablepro"></a><h3><a href="project.html?id=cablepro">CâblePro</a></h3>
+  <p>An ERP for an automotive cable manufacturer, designed around IATF 16949 quality and traceability.</p>
+  <p class="me"><b>I built</b> the technical database, material-cost calculations, integration with industrial scales and measurement systems, quality dashboards with threshold alerts, and a React and Three.js platform for workshops.</p>
+  <p class="stk">.NET, WPF, C#, SQL, React, Three.js</p></div></article>
+
+<article class="p s"><div class="mono k">Freelance<br>Upwork</div><div>
+  <a class="tl" href="project.html?id=freelance" data-id="freelance"></a><h3><a href="project.html?id=freelance">Web and mobile for clients</a></h3>
+  <p>Websites, custom web platforms, and cross-platform apps, delivered from design to deployment, with third-party APIs such as payments and maps.</p>
+  <p class="stk">React, Next.js, Node.js, Flutter, Firebase, MongoDB, Laravel</p></div></article>
+
+<div class="also x mono">Also built at Tadreex: Chest Drainage Simulator</div>
+<div class="also g mono">Off the clock: two-time Tunisian Street Fighter 6 champion · esports team manager · Twitch streamer</div>
+
+<h2>Skills</h2>
+<div class="cols">
+  <div><h3>Engines and 3D</h3><p>Unreal Engine 5, Unity, C++, C#, Blueprints, Blender, Cascadeur, Three.js</p></div>
+  <div><h3>AI</h3><p>Imitation learning, PyTorch, TensorFlow, behavior trees, state machines</p></div>
+  <div><h3>Software</h3><p>.NET, React, React Native, Node.js, Laravel, SQL, REST APIs, Git</p></div>
+  <div><h3>Languages</h3><p>Arabic (native), French (fluent), English (fluent)</p></div>
+</div>
+</main>
+<footer><div class="wrap">Arabic (native), French and English (fluent)</div><div class="wrap"><nav class="flinks" aria-label="Contact"><a href="mailto:benlazrakibrahim@gmail.com">Email</a><a href="https://github.com/ibrahimlazrak" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/ibrahim-ben-lazrak/" target="_blank" rel="noopener">LinkedIn</a></nav></div></footer>
+
+<script src="js/media.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

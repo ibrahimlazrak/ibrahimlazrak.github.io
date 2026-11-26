@@ -1,0 +1,6 @@
+/* the name looks the same in every view */
+body[data-view] header h1{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;line-height:.95;letter-spacing:-.01em;font-size:clamp(3.4rem,10vw,7.5rem)}
+/* XR view: give the name column more room so the name stays on two lines */
+body[data-view="xr"] header .wrap{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+body[data-view="xr"] header h1{white-space:nowrap}
+@media (max-width:760px){body[data-view="xr"] header h1{white-space:normal}}

@@ -1,0 +1,3 @@
+/* transparent cut-out photo: no box, no white background */
+.hero .hero-photo{width:260px;height:260px;object-fit:contain;border-radius:0;background:none;border:0;box-shadow:none}
+@media (max-width:760px){.hero .hero-photo{width:140px;height:140px;border-radius:0}}

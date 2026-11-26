@@ -1,0 +1,21 @@
+/* hero: name, short intro and photo, then the view tabs */
+header{padding-top:48px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:40px;align-items:center}
+.hero-photo{width:260px;height:260px;object-fit:cover;border-radius:20px;background:#fff;border:1px solid var(--line);display:block;justify-self:end}
+.hero .lead{font-size:1.15rem;color:var(--muted);max-width:30em;margin:18px 0 20px}
+.hero .links{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.hero .links a{text-decoration:none;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:8px 18px;transition:background-color .15s ease,color .15s ease,border-color .15s ease}
+.hero .links a:hover{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.tabs{margin:44px 0 24px;padding-top:28px;border-top:1px solid var(--line)}
+/* the XR headset sits beside the XR text, inside the view area */
+body[data-view="xr"] header .wrap{display:block}
+body[data-view="xr"] .viewbar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:32px;align-items:start}
+body[data-view="xr"] .viewbar>*{grid-column:1}
+body[data-view="xr"] .viewbar #vr{grid-column:2;grid-row:1/4;align-self:center}
+/* switching views fades only the view area, not the hero */
+.fade header .wrap>.hero{opacity:1}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;gap:24px}
+  .hero-photo{width:140px;height:140px;justify-self:start;order:-1;border-radius:16px}
+  body[data-view="xr"] .viewbar{display:block}
+}
