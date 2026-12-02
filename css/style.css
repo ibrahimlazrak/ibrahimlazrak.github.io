@@ -140,3 +140,24 @@ background:repeating-linear-gradient(135deg,transparent 0 14px,color-mix(in srgb
 #d .nda-t{font-size:clamp(1.5rem,2.6vw,2.1rem);padding:0;margin:0}
 #d .nda p{color:var(--muted);margin:0;max-width:30em;font-size:.98rem}
 @media (max-width:520px){.nda{aspect-ratio:auto;padding:36px 20px}}
+
+/* lock closes once on load, then stays still */
+.nda-ic{width:56px;height:56px;overflow:visible}
+.nda-sh,.nda-body{transform-box:view-box}
+.nda-sh{transform-origin:16px 10.5px;animation:nda-shut .9s cubic-bezier(.3,.7,.4,1) .25s both}
+.nda-body{transform-origin:12px 20.5px;animation:nda-thud .35s ease-out .88s both}
+.nda-kh{fill:transparent;animation:nda-key .3s ease-out 1s both}
+.nda>:not(.nda-ic){animation:nda-in .5s ease-out both}
+.nda-k{animation-delay:1.05s!important}
+.nda-t{animation-delay:1.15s!important}
+.nda p{animation-delay:1.25s!important}
+@keyframes nda-shut{
+  0%{transform:translateY(-4px) rotate(-28deg)}
+  45%{transform:translateY(-4px) rotate(0)}
+  70%{transform:translateY(.6px)}
+  85%{transform:translateY(-.4px)}
+  100%{transform:none}}
+@keyframes nda-thud{0%{transform:none}35%{transform:scale(1.06,.92)}100%{transform:none}}
+@keyframes nda-key{to{fill:var(--acc)}}
+@keyframes nda-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.nda-sh,.nda-body,.nda>:not(.nda-ic){animation:none}.nda-kh{animation:none;fill:var(--acc)}}

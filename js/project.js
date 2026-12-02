@@ -41,7 +41,7 @@
   if (p.private){
     // Confidential work: a friendly panel instead of footage
     vid.innerHTML = '<div class="nda" role="note">'
-      + '<svg class="nda-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.4"/></svg>'
+      + '<svg class="nda-ic" viewBox="0 0 24 24" aria-hidden="true"><path class="nda-sh" d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><g class="nda-body"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><circle class="nda-kh" cx="12" cy="15.5" r="1.4"/></g></svg>'
       + '<div class="mono nda-k">Private project</div>'
       + '<h2 class="nda-t">Sorry, can\u2019t show this one</h2>'
       + '<p>I built this ' + p.private + ', so the footage isn\u2019t mine to share. '

@@ -1,6 +1,6 @@
 (function(){
   var T={
-    games:["Gameplay and AI Programmer.","Unreal Engine 5 and Unity. I build combat, enemy AI, and systems where timing and animation decide whether a fight feels fair."],
+    games:["Gameplay Programmer.","Unreal Engine 5 and Unity. I build combat, enemy AI, and systems where timing and animation decide whether a fight feels fair."],
     xr:["XR, simulation and applied AI engineer.","VR training for medicine and industry, validated with doctors and deployed on real headsets, plus AI that learns from how people play."],
     software:["Software engineer, industrial systems.","ERP and traceability software for manufacturers, with optimization, reporting, and mobile apps, plus full-stack freelance work."]
   };
