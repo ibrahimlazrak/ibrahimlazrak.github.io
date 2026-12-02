@@ -31,18 +31,14 @@ var MEDIA = (function(){
     a.addEventListener('mouseleave', function(){ v.pause(); v.currentTime = 0.5; });
   }
 
-  // Detail page: full video, or the image, or a note saying which file to add.
-  function full(box, id){
+  // Detail page: full video, or the image. If neither exists, calls missing() so the page can hide the media column.
+  function full(box, id, missing){
     var v = document.createElement('video');
     v.controls = true; v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true;
     v.src = 'assets/videos/' + fname(id) + '.mp4';
     v.addEventListener('error', function(){
       v.remove();
-      tryImage(box, id, 'shot', function(){
-        var p = document.createElement('p'); p.className = 'note';
-        p.innerHTML = 'Add a video at <code>assets/videos/' + fname(id) + '.mp4</code> or an image at <code>assets/images/' + fname(id) + '.jpg</code>.';
-        box.appendChild(p);
-      });
+      tryImage(box, id, 'shot', missing);
     });
     box.appendChild(v);
   }

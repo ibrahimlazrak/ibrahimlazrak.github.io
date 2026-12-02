@@ -1,7 +1,9 @@
 // Project texts shown on the detail pages. Edit them here.
+// "private": set it when the project is confidential; the page shows a "can't show this one" panel instead of media.
 // about / intro / learned are the three tabs. Projects without them show summary and "built" instead.
 var PROJECTS = {
   "tadreex-lobby": {
+    "private": "at Tadreex for their clients",
     "title": "Tadreex Lobby",
     "tag": "Professional<br>Tadreex · Unity",
     "summary": "The entry point of a VR safety-training platform. One app connects to the server, checks what each client subscribed to, and downloads only their modules.",
@@ -12,24 +14,27 @@ var PROJECTS = {
     "learned": "This project took me beyond gameplay into system architecture: structuring Addressable groups for remote delivery, managing catalogs and updates, and handling interrupted downloads, storage limits on standalone headsets, and keeping the user informed during heavy loads.<br>It also taught me to design around a business requirement, subscription-based access, and to build something other people depend on in production."
   },
   "chemical-spill": {
+    "private": "at Tadreex for their clients",
     "title": "Chemical Spill Simulator",
     "tag": "Serious game<br>Tadreex · Unity",
     "summary": "VR chemical-safety training: workers practice cleaning up multiple spills and storing chemicals safely, and get scored on their mistakes.",
     "built": "<b>I built</b> the exercise logic: hazard-compatibility rules, randomized exercises, mistake scoring and the final review.",
-    "stack": "Unity, C#, XR Interaction Toolkit, URP, Unity Localization, TextMeshPro",
+    "stack": "Unity, C#, XR Interaction Toolkit, URP, Unity Localization",
     "about": "Chemical Spill Simulator trains workers to clean up multiple chemical spills and to store chemicals safely. In the spill exercise the trainee handles gloves, the cabinet door and the bottle, pours sand, scoops with a dustpan, throws waste away and washes their hands. In the storage exercise they load a cabinet from a trolley and must decide which bottles can go together.<br>Mistakes have consequences: close the cap while wearing gloves and the gloves tear, which adds steps to remove and replace them.",
     "intro": "I built the systems behind both exercises:<br>• <b>Pouring and scooping:</b> pour rate that follows how far the bag is tilted, trigger zones that link the bag to the tank, and a dustpan that scoops and pours into a bin.<br>• <b>Storage logic:</b> a nine-hazard compatibility matrix with live red, yellow and green feedback per shelf, and a generator that builds a new exercise every time the scene starts and always leaves a solution without conflicts.<br>• <b>Assessment:</b> a guided mode and a no-assistance mode, a free-order mode that scores steps done out of order or not at all, a mistake tracker for dropped and knocked-over objects, and a review screen with a score and a step-by-step timeline.<br>• <b>Comfort and reach:</b> controller haptics, procedural VR arms with different outfits, hand-restricted interactions, and Arabic, French and English with right-to-left text."
   },
   "first-aid": {
+    "private": "at Tadreex for their clients",
     "title": "First Aid Simulator",
     "tag": "Serious game<br>Tadreex · Unity",
     "summary": "VR first-aid training with seven emergency scenarios where trainees treat the victims correctly and call for help, with coaching and scoring. More scenarios are in development.",
     "built": "<b>I built</b> the scenario flow and interactions, from the emergency call to the treatment steps, the coaching and the scoring.",
-    "stack": "Unity, C#, XR Interaction Toolkit, TextMeshPro, Mixamo",
+    "stack": "Unity, C#, XR Interaction Toolkit",
     "about": "First Aid Simulator puts the trainee in front of an injured person and asks them to react like a first responder. Seven emergency scenarios cover bleeding wounds, a wound with an object in it, open fractures, first-degree and third-degree burns, bruises and concussion.",
     "intro": "The trainee follows a coaching card step by step. A correct action adds points and plays a sound, a mistake deducts points, and each step has its own voice instruction.<br>I built:<br>• <b>A working phone:</b> the trainee dials the emergency number on a keypad, a wrong number shows an error, and a correct one rings and changes the phone screen.<br>• <b>Timed treatment:</b> a radial progress ring with a minimum duration, for actions like applying pressure.<br>• <b>First-aid items that restock</b> when you grab them, so the supply never runs out.<br>• <b>Characters that react</b> after a delay, with animation triggers and props.<br>• <b>Quiz and score screens</b> at the end of each scenario."
   },
   "tour-360": {
+    "private": "at Tadreex for their clients",
     "title": "Interactive 360° Video Tours",
     "tag": "Professional<br>Tadreex · Unity",
     "summary": "VR training built from 360° video and images captured on the client's own site. Trainees move through the site, answer questions and spot hazards. Delivered to more than 5 industrial clients.",
@@ -39,6 +44,7 @@ var PROJECTS = {
     "intro": "I built the engine that runs every tour:<br>• <b>Pauses, quizzes and hazard hunts:</b> hits and misses are checked by viewing direction, with a miss limit, optional hints, and a replay of the last seconds.<br>• <b>Time skips:</b> fast motion with blur, wave and darkened view edges to reduce discomfort, or a fade to black that jumps ahead.<br>• <b>A patch that hides the camera operator</b> and follows them as the video changes.<br>• <b>A safe zone</b> that brings the user back if they walk away, so panels stay lined up with the image.<br>• <b>Tour content stored as editable assets</b> (start, end, pauses, questions, info pop-ups), shared across scenes, plus an editor mode that places hazard zones by aiming at them.<br>• <b>Large videos</b> loaded from an imported clip, StreamingAssets or headset storage, with a loading bar and performance logging on the headset."
   },
   "endoscopy-simulator": {
+    "private": "at Tadreex with doctors and hospitals",
     "title": "Endoscopy simulator",
     "tag": "Professional<br>Tadreex · Medical",
     "summary": "VR training that lets medical students practice endoscopy when real opportunities are scarce, built with Tunisian doctors and university hospitals.",
@@ -46,6 +52,7 @@ var PROJECTS = {
     "stack": "Unity, Unreal Engine, C#, C++, Blueprints, Oculus SDK"
   },
   "risk-hunt": {
+    "private": "at Tadreex for their clients",
     "title": "Risk Hunt series and PPE selection",
     "tag": "Professional<br>Tadreex · Safety",
     "summary": "VR exercises that train workers to spot risks and choose the right protective equipment for fire, chemical, and other hazards.",
@@ -113,6 +120,7 @@ var PROJECTS = {
     "learned": "It taught me a lot about working around Unreal's 2D limitations, and improved my Blueprints, asset management, and 2D game development with PaperZD."
   },
   "production-plus": {
+    "private": "for Production Plus and the factories that run it",
     "title": "Production Plus (ERP)",
     "tag": "Industry<br>Production Plus",
     "summary": "A custom ERP for cardboard manufacturers covering stock, traceability from order to delivery, quotes, invoicing, and production costs.",
@@ -120,6 +128,7 @@ var PROJECTS = {
     "stack": ".NET, WPF, C#, SQL, React, React Native"
   },
   "cablepro": {
+    "private": "during my internship at KBE Elektrotechnik",
     "title": "CâblePro",
     "tag": "Internship<br>KBE Elektrotechnik",
     "summary": "An ERP for an automotive cable manufacturer, designed around IATF 16949 quality and traceability.",
